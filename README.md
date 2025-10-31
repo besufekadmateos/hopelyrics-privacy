@@ -1,0 +1,2 @@
+# hopelyrics-privacy
+hopelyrics-privacy
